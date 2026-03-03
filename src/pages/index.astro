@@ -1,0 +1,41 @@
+---
+const now = new Date().toISOString();
+---
+
+<html lang="en">
+    <head>
+        <meta charset="utf-8" />
+        <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+        <link rel="icon" href="/favicon.ico" />
+        <meta name="viewport" content="width=device-width" />
+        <title>Astro Node Middleware Leak</title>
+        <style>
+            body {
+                font-family: system-ui, sans-serif;
+                max-width: 800px;
+                margin: 2rem auto;
+                padding: 0 1rem;
+            }
+            .info {
+                background: #f0f0f0;
+                padding: 1rem;
+                border-radius: 8px;
+                margin: 1rem 0;
+            }
+        </style>
+    </head>
+    <body>
+        <h1>Astro Node.js middleware leak</h1>
+        <p>This page is generated at build time.</p>
+
+        <div class="info">
+            <p><strong>Rendered at:</strong> {now}</p>
+        </div>
+
+        <p>
+            Reload the page to see that the rendered time stays the same.
+            Refreshing multiple times should cause the
+            `MaxListenersExceededWarning` to appear in the Node.js logs.
+        </p>
+    </body>
+</html>

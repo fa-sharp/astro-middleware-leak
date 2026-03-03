@@ -1,0 +1,18 @@
+{
+  "name": "astro-middleware-leak",
+  "type": "module",
+  "version": "0.0.1",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "astro": "astro"
+  },
+  "dependencies": {
+    "@astrojs/node": "^10.0.0-beta.6",
+    "@fastify/middie": "^9.2.0",
+    "@fastify/static": "^9.0.0",
+    "astro": "^6.0.0-beta.17",
+    "fastify": "^5.7.4"
+  }
+}
